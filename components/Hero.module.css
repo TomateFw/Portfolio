@@ -1,0 +1,56 @@
+.heroseclayout {
+  height: 90vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.herosectext {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+
+  max-width: 900px;
+  margin: 0 auto;
+}
+.herosectext h1 {
+  font-family: "Instrument Serif", sans-serif;
+  letter-spacing: -0.02em;
+  font-size: 3.5vw;
+  font-weight: 400;
+  font-style: italic;
+  text-align: center;
+  color: #a5a4a4;
+}
+.herosectextp {
+  font-size: 1.5vw;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  text-align: center;
+  color: #d3d0d0;
+
+  max-width: 600px;
+  margin: 0 auto;
+}
+@media (max-width: 1224px) {
+  .herosectext h1 {
+    font-size: 5.5vw;
+  }
+  .herosectextp {
+    font-size: 2vw;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .herosectext h1 {
+    font-size: 6vw;
+  }
+  .herosectextp {
+    font-size: 3vw;
+    max-width: 500px;
+  }
+}
